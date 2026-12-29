@@ -80,4 +80,4 @@ Open `notebooks/credit_card_fraud_detection.ipynb` in VS Code (with the Python a
 
 ## Documentation
 
-Add your project report, diagrams, or presentation to `docs/` and link them here when available.
+[View full project documentation (Bulgarian, PDF)](docs/Credit-Card-Fraud-Detection-BG.pdf)
